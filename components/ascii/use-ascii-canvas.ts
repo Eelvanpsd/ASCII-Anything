@@ -198,7 +198,8 @@ export function useAsciiCanvas(draw: AsciiDraw, options: AsciiCanvasOptions = {}
 
     const resize = () => {
       if (disposed) return;
-      const rect = canvas.getBoundingClientRect();
+      // Layout size, not the painted size, so the grid stays right inside a scaled parent.
+      const rect = { width: canvas.clientWidth, height: canvas.clientHeight };
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const style = getComputedStyle(canvas);
       frame.width = rect.width;
@@ -257,8 +258,8 @@ export function useAsciiCanvas(draw: AsciiDraw, options: AsciiCanvasOptions = {}
 
     const track = (event: PointerEvent) => {
       const rect = canvas.getBoundingClientRect();
-      pointer.x = event.clientX - rect.left;
-      pointer.y = event.clientY - rect.top;
+      pointer.x = ((event.clientX - rect.left) * frame.width) / (rect.width || 1);
+      pointer.y = ((event.clientY - rect.top) * frame.height) / (rect.height || 1);
       pointer.col = Math.floor((pointer.x - offsetX) / frame.cellWidth);
       pointer.row = Math.floor((pointer.y - offsetY) / frame.cellHeight);
       pointer.active = true;

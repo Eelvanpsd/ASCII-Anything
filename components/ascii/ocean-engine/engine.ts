@@ -66,7 +66,8 @@ export class OceanEngine {
   }
 
   private resize() {
-    const rect = this.canvas.getBoundingClientRect();
+    // ASCII anything: layout size, so the ocean stays right inside a scaled parent.
+    const rect = { width: this.canvas.clientWidth, height: this.canvas.clientHeight };
     if (rect.width < 1 || rect.height < 1) return;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     this.renderer.resize(rect.width, rect.height, dpr);
@@ -115,9 +116,9 @@ export class OceanEngine {
 
   private toLocal(e: PointerEvent) {
     const rect = this.canvas.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    const inside = x >= 0 && y >= 0 && x <= rect.width && y <= rect.height;
+    const inside = e.clientX >= rect.left && e.clientY >= rect.top && e.clientX <= rect.right && e.clientY <= rect.bottom;
+    const x = ((e.clientX - rect.left) * this.canvas.clientWidth) / (rect.width || 1);
+    const y = ((e.clientY - rect.top) * this.canvas.clientHeight) / (rect.height || 1);
     return { x, y, inside };
   }
 
