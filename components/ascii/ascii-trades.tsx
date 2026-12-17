@@ -23,12 +23,14 @@ export type AsciiTradesProps = {
 type Trade = { buy: boolean; size: number; price: number; at: number; born: number };
 
 /** A trade tape. Every fill slides in at the top with its side, size and price, and large ones stand out. The trades are simulated. */
-export default function AsciiTrades({ cellSize = 12, pair = 'BTC / USD', price = 64231.5, rate = 5, up = '#3fb950', down = '#f85149', color, className, style }: AsciiTradesProps) {
+export default function AsciiTrades({ cellSize = 12, pair = 'AVAX / USD', price = 36.74, rate = 5, up = '#3fb950', down = '#f85149', color, className, style }: AsciiTradesProps) {
   const state = useRef({ list: [] as Trade[], last: 0, due: 0, start: 0, buys: 0, sells: 0 });
 
   const ref = useAsciiCanvas(
     ({ cols, rows, time, delta, put }) => {
       const s = state.current;
+      // Cheap assets need more digits to show a move.
+      const digits = price >= 1000 ? 2 : price >= 1 ? 3 : 5;
       if (!s.last) {
         s.last = price;
         s.start = Date.now() - time * 1000;
@@ -39,7 +41,7 @@ export default function AsciiTrades({ cellSize = 12, pair = 'BTC / USD', price =
         const buy = Math.random() < 0.5 + 0.25 * Math.sin(time * 0.3);
         // Most trades are small. Now and then a large one goes through.
         const size = Math.random() < 0.06 ? 2 + Math.random() * 6 : Math.pow(Math.random(), 2.5) * 1.4 + 0.002;
-        s.last *= 1 + (buy ? 1 : -1) * size * 0.00004 + (Math.random() - 0.5) * 0.00008;
+        s.last *= 1 + (buy ? 1 : -1) * size * 0.00006 + (Math.random() - 0.5) * 0.0003;
         s.list.unshift({ buy, size, price: s.last, at: s.start + time * 1000, born: time });
         if (buy) s.buys += size;
         else s.sells += size;
@@ -50,7 +52,7 @@ export default function AsciiTrades({ cellSize = 12, pair = 'BTC / USD', price =
         for (let i = 0; i < text.length; i++) if (col + i >= 0 && col + i < cols) put(col + i, row, text[i], alpha, ink);
       };
       const wide = cols >= 44;
-      const lastText = s.last.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const lastText = s.last.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
       write(pair, 1, 0, 0.95);
       write(lastText, cols - 1 - lastText.length, 0, 0.95, s.list[0]?.buy ? up : down);
       write(wide ? 'TIME      SIDE      SIZE        PRICE' : 'SIDE      SIZE        PRICE', 1, 2, 0.4);
@@ -74,7 +76,7 @@ export default function AsciiTrades({ cellSize = 12, pair = 'BTC / USD', price =
         }
         write(trade.buy ? 'BUY ' : 'SELL', col, row, alpha, ink);
         write(trade.size.toFixed(4).padStart(8), col + 6, row, alpha, big ? ink : undefined);
-        write(trade.price.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).padStart(13), col + 16, row, alpha, ink);
+        write(trade.price.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits }).padStart(13), col + 16, row, alpha, ink);
         const bar = Math.min(barRoom, Math.max(1, Math.round(Math.sqrt(trade.size / 8) * barRoom)));
         for (let k = 0; k < bar; k++) put(barFrom + k, row, big ? '#' : '=', alpha * (big ? 1 : 0.7), ink);
       }

@@ -31,19 +31,22 @@ export type AsciiMarketMapProps = {
 type Box = { index: number; value: number; x: number; y: number; w: number; h: number };
 
 const COINS: AsciiMarketMapCoin[] = [
-  { symbol: 'BTC', cap: 1300 },
-  { symbol: 'ETH', cap: 420 },
-  { symbol: 'BNB', cap: 92 },
-  { symbol: 'SOL', cap: 86 },
-  { symbol: 'XRP', cap: 70 },
-  { symbol: 'TON', cap: 22 },
-  { symbol: 'DOGE', cap: 30 },
-  { symbol: 'ADA', cap: 25 },
-  { symbol: 'AVAX', cap: 18 },
-  { symbol: 'TRX', cap: 16 },
-  { symbol: 'LINK', cap: 12 },
-  { symbol: 'DOT', cap: 9 },
-  { symbol: 'UNI', cap: 7 },
+  { symbol: 'AVAX', cap: 1500 },
+  { symbol: 'USDC', cap: 520 },
+  { symbol: 'USDT', cap: 430 },
+  { symbol: 'BTC.b', cap: 360 },
+  { symbol: 'sAVAX', cap: 300 },
+  { symbol: 'WETH.e', cap: 150 },
+  { symbol: 'JOE', cap: 120 },
+  { symbol: 'AAVE.e', cap: 90 },
+  { symbol: 'GMX', cap: 80 },
+  { symbol: 'LINK.e', cap: 70 },
+  { symbol: 'QI', cap: 55 },
+  { symbol: 'COQ', cap: 50 },
+  { symbol: 'PNG', cap: 40 },
+  { symbol: 'KET', cap: 30 },
+  { symbol: 'ARENA', cap: 26 },
+  { symbol: 'GUN', cap: 22 },
 ];
 const FLAT: AsciiRgb = [44, 46, 54];
 

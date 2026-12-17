@@ -25,9 +25,9 @@ export type AsciiSwapProps = {
 /** The curve of a constant product pool. Every swap slides the pool along it and moves the price. The swaps are simulated. */
 export default function AsciiSwap({
   cellSize = 11,
-  base = 'ETH',
+  base = 'AVAX',
   quote = 'USDC',
-  reserves = [1200, 3900000],
+  reserves = [120000, 4400000],
   rate = 0.8,
   accent = '#f0b03f',
   interactive = true,

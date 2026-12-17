@@ -178,7 +178,7 @@ Every component, with a link to its live demo, its source file and the helper fi
 
 | Component | What it does | Source | Needs |
 | --- | --- | --- | --- |
-| [ASCII Coin](https://asciianything.dev/components/ascii-coin) | A spinning coin with a token mark on its face: Bitcoin, Ethereum, Solana, Avalanche or BNB. | [`ascii-coin.tsx`](components/ascii/ascii-coin.tsx) | hook |
+| [ASCII Coin](https://asciianything.dev/components/ascii-coin) | A coin with real thickness, ray cast one character at a time. Turns between the AVAX and HOOK coins, with a reeded rim and light from the top left. | [`ascii-coin.tsx`](components/ascii/ascii-coin.tsx) | hook |
 | [ASCII Chart](https://asciianything.dev/components/ascii-chart) | A candlestick chart drawn in characters. It runs on simulated prices unless you pass your own candles. | [`ascii-chart.tsx`](components/ascii/ascii-chart.tsx) | hook |
 | [ASCII Ticker](https://asciianything.dev/components/ascii-ticker) | Price tapes scrolling across the grid. The built-in numbers are samples, so pass items for real prices. | [`ascii-ticker.tsx`](components/ascii/ascii-ticker.tsx) | hook |
 | [ASCII Order Book](https://asciianything.dev/components/ascii-order-book) | A live order book: asks above, bids below, with cumulative depth bars. The data is simulated. | [`ascii-order-book.tsx`](components/ascii/ascii-order-book.tsx) | hook |

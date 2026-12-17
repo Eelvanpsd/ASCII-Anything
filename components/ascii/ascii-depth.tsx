@@ -5,6 +5,8 @@ import { asciiCanvasStyle, useAsciiCanvas } from './use-ascii-canvas';
 
 export type AsciiDepthProps = {
   cellSize?: number;
+  /** Asset the depth is counted in. */
+  asset?: string;
   /** Mid price the book is built around. */
   price?: number;
   /** Price distance covered on each side, as a share of the price. */
@@ -33,7 +35,8 @@ function wave(x: number, t: number) {
 /** A market depth chart: bids pile up to the left of the mid price, asks to the right. The book is simulated. */
 export default function AsciiDepth({
   cellSize = 10,
-  price = 64231.5,
+  asset = 'AVAX',
+  price = 36.74,
   range = 0.02,
   speed = 1,
   up = '#3fb950',
@@ -88,21 +91,24 @@ export default function AsciiDepth({
 
       for (let row = 2; row <= floor; row++) put(center, row, row % 2 ? '|' : ' ', 0.4);
       for (let col = 0; col < cols; col++) put(col, floor + 1, '-', 0.25);
-      const label = s.mid.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      // Cheap assets need more digits to show a move.
+      const digits = price >= 1000 ? 2 : price >= 1 ? 3 : 5;
+      const format = (value: number, places = digits) => value.toLocaleString('en-US', { minimumFractionDigits: places, maximumFractionDigits: places });
+      const label = format(s.mid);
       write(label, center - Math.floor(label.length / 2), 0, 0.95);
       write('BIDS', 1, 0, 0.6, up);
       write('ASKS', cols - 5, 0, 0.6, down);
-      const edge = (side: number) => (s.mid * (1 + side * range)).toLocaleString('en-US', { maximumFractionDigits: 0 });
+      const edge = (side: number) => format(s.mid * (1 + side * range), Math.max(0, digits - 1));
       write(edge(-1), 1, floor + 2, 0.5);
       write(edge(1), cols - 1 - edge(1).length, floor + 2, 0.5);
-      write(`SPREAD ${(s.mid * 0.00008).toFixed(2)}`, center - 6, floor + 2, 0.5);
+      write(`SPREAD ${format(s.mid * 0.00008, digits + 1)}`, center - 6, floor + 2, 0.5);
 
       if (interactive && pointer.active && pointer.col !== center && pointer.col > 0 && pointer.col < cols - 1) {
         const side = pointer.col > center ? 1 : -1;
         const i = Math.min(half - 1, Math.abs(pointer.col - center) - 1);
         const at = s.mid * (1 + (side * range * (i + 1)) / half);
         for (let row = 2; row <= floor; row++) put(pointer.col, row, '|', 0.7);
-        const text = ` ${at.toLocaleString('en-US', { maximumFractionDigits: 1 })}  ${(sides[side > 0 ? 1 : 0][i] * 1.9).toFixed(1)} BTC `;
+        const text = ` ${format(at)}  ${(sides[side > 0 ? 1 : 0][i] * 190).toFixed(0)} ${asset} `;
         write(text, Math.max(0, Math.min(cols - text.length, pointer.col + (side > 0 ? -text.length - 1 : 2))), 2, 1, side > 0 ? down : up);
       }
     },

@@ -35,8 +35,8 @@ const LEVELS = '_.-~^';
 
 /** A large price built from characters, with its change and a small chart drawn in punctuation. */
 export default function AsciiPrice({
-  pair = 'BTC / USD',
-  price = 64231.5,
+  pair = 'AVAX / USD',
+  price = 36.74,
   simulate = true,
   decimals = 2,
   char = '#',

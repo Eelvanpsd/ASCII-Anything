@@ -25,18 +25,24 @@ export type AsciiTickerProps = {
 };
 
 const SAMPLE: AsciiTickerItem[] = [
-  { symbol: 'BTC', price: 64210.5, change: 1.82 },
-  { symbol: 'ETH', price: 3124.18, change: -0.64 },
-  { symbol: 'SOL', price: 148.32, change: 3.41 },
   { symbol: 'AVAX', price: 36.74, change: 2.05 },
-  { symbol: 'BNB', price: 582.9, change: -0.22 },
-  { symbol: 'LINK', price: 14.86, change: 0.93 },
-  { symbol: 'ARB', price: 1.12, change: -1.47 },
-  { symbol: 'DOGE', price: 0.1584, change: 4.12 },
+  { symbol: 'sAVAX', price: 43.12, change: 2.11 },
+  { symbol: 'BTC.b', price: 64210.5, change: 1.82 },
+  { symbol: 'JOE', price: 0.4218, change: 3.41 },
+  { symbol: 'PNG', price: 0.2864, change: -1.47 },
+  { symbol: 'QI', price: 0.0152, change: 0.93 },
+  { symbol: 'GMX', price: 28.46, change: -0.64 },
+  { symbol: 'COQ', price: 0.00000152, change: 6.3 },
+  { symbol: 'KET', price: 0.0431, change: 4.12 },
+  { symbol: 'ARENA', price: 0.0219, change: -2.3 },
+  { symbol: 'WETH.e', price: 3124.18, change: -0.58 },
+  { symbol: 'LINK.e', price: 14.86, change: 0.71 },
+  { symbol: 'AAVE.e', price: 96.4, change: 1.14 },
+  { symbol: 'USDC', price: 1, change: 0.01 },
 ];
 
 function money(value: number) {
-  const digits = value >= 100 ? 2 : value >= 1 ? 3 : 4;
+  const digits = value >= 100 ? 2 : value >= 1 ? 3 : value >= 0.001 ? 4 : 8;
   return value.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
 }
 

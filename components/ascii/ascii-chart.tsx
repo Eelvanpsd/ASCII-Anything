@@ -47,7 +47,7 @@ export default function AsciiChart({
   speed = 1,
   interval = 1.2,
   volatility = 1,
-  price = 64000,
+  price = 36.5,
   body = '#',
   volume = true,
   up = '#3fb950',

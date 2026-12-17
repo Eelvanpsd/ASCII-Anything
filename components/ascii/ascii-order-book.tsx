@@ -25,8 +25,8 @@ export type AsciiOrderBookProps = {
 /** A live order book: asks above, bids below, with cumulative depth bars. Simulated data. */
 export default function AsciiOrderBook({
   cellSize = 12,
-  price = 3124,
-  step = 0.5,
+  price = 36.74,
+  step = 0.01,
   speed = 1,
   bar = '#',
   up = '#3fb950',
