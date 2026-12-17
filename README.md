@@ -1,34 +1,51 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-  <img src="assets/logo-light.svg" alt="ASCII Anything logo: a letter A drawn with characters" width="220">
-</picture>
-
-# ASCII Anything
-
-**87 React components that draw with characters.**
-Scenes, backgrounds, text, objects, crypto and pointer effects. Copy a file, paste it, done.
-
-![components](https://img.shields.io/badge/components-87-f0b03f?style=flat-square)
-![react](https://img.shields.io/badge/react-18%20%7C%2019-ededed?style=flat-square)
-![typescript](https://img.shields.io/badge/typescript-strict-ededed?style=flat-square)
-![dependencies](https://img.shields.io/badge/dependencies-react%20only-ededed?style=flat-square)
-![license](https://img.shields.io/badge/license-MIT-ededed?style=flat-square)
-
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
+    <img src="assets/logo-light.svg" alt="ASCII Anything" width="200">
+  </picture>
+  <br />
+  <br />
+  <h1>ASCII Anything</h1>
+  <h3>React components that draw with characters.</h3>
+  <p>87 free ASCII effects for React: living scenes, backgrounds, text, objects, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
+  <p>
+    <a href="https://github.com/Eelvanpsd/ASCII-Anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Eelvanpsd/ASCII-Anything?style=flat&logo=github&label=Stars&color=27272a&labelColor=18181b"></a>
+    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-27272a?style=flat&labelColor=18181b"></a>
+    <img alt="87 components" src="https://img.shields.io/badge/Components-87-27272a?style=flat&labelColor=18181b">
+    <img alt="Dependencies: React only" src="https://img.shields.io/badge/Dependencies-React%20only-27272a?style=flat&labelColor=18181b">
+  </p>
+  <p>
+    <a href="#whats-inside"><strong>What's inside</strong></a> ·
+    <a href="#installation"><strong>Installation</strong></a> ·
+    <a href="#all-components"><strong>All components</strong></a> ·
+    <a href="#build-your-own-effect"><strong>Build your own</strong></a>
+  </p>
+  <br />
 </div>
 
-## What this is
+<img src="assets/hero.jpg" alt="Nine ASCII Anything scenes: Ocean, Koi, Dragon, Jellyfish, Flock, Planet, City, Tree and Physics" width="100%">
 
-A library of ASCII effects for React. Every component is one TypeScript file that you own after you copy it: no package to install, no build step, no wrapper to fight. The only import outside this folder is `react`.
+## What's inside
 
-- **87 components** in 7 categories, from full living scenes to small text effects
-- **Typed props** with sensible defaults, so `<AsciiOcean />` already looks right
+Every component is one TypeScript file with typed props and sensible defaults, so `<AsciiOcean />` already looks right. The only import outside the folder is `react`.
+
+| Category | Count | What you will find |
+| --- | ---: | --- |
+| [Media](#media) | 3 | Images and SVG icons turned into live character grids |
+| [Text](#text) | 12 | Block letters, typewriters, split flaps, terminals and counters |
+| [Scenes](#scenes) | 10 | Living scenes: an ocean, koi, a dragon, a city, mountains |
+| [Backgrounds](#backgrounds) | 24 | Rain, waves, fire, tunnels, beams and other full section fills |
+| [Objects](#objects) | 11 | Globes, maps, treemaps, calendars and other shaded objects |
+| [Crypto](#crypto) | 15 | Charts, order books, mempools, trade tapes and tokens |
+| [Interactive](#interactive) | 12 | Buttons, keyboards, file trees and pointer effects |
+
 - **Sharp on every screen**: canvases follow the size of their box and the pixel density of the display
 - **Quiet when it should be**: animation pauses while a canvas is off screen and respects `prefers-reduced-motion`
 - **Works with the App Router**: every file starts with `'use client'`
 
-## Quick start
+## Installation
 
 **1. Copy the files.** Grab the whole folder:
 
@@ -66,9 +83,11 @@ import AsciiCounter from '@/components/ascii/ascii-counter';
 <AsciiCounter to={12480} duration={2} separator="," />
 ```
 
-## Components
+## All components
 
-### Media (3)
+Every component, what it does and which helper files it needs next to it.
+
+### Media
 
 | Component | What it does | Needs |
 | --- | --- | --- |
@@ -76,7 +95,7 @@ import AsciiCounter from '@/components/ascii/ascii-counter';
 | [ASCII Glass](components/ascii/ascii-glass.tsx) | An image seen through ribbed glass. Each rib bends and smears what is behind it. | hook |
 | [ASCII Icon](components/ascii/ascii-icon.tsx) | Wrap any inline SVG icon and it renders as characters instead of strokes. | hook |
 
-### Text (12)
+### Text
 
 | Component | What it does | Needs |
 | --- | --- | --- |
@@ -93,7 +112,7 @@ import AsciiCounter from '@/components/ascii/ascii-counter';
 | [ASCII Counter](components/ascii/ascii-counter.tsx) | A number in large block digits built from characters. It counts up when it scrolls into view, and digits flicker through other characters until they settle. | nothing |
 | [ASCII Banner](components/ascii/ascii-banner.tsx) | Large block letters set in plain text, like a terminal banner. Letters, digits and basic punctuation. | nothing |
 
-### Scenes (10)
+### Scenes
 
 | Component | What it does | Needs |
 | --- | --- | --- |
@@ -108,7 +127,7 @@ import AsciiCounter from '@/components/ascii/ascii-counter';
 | [ASCII Physics](components/ascii/ascii-physics.tsx) | Soft shapes with faces that fall, pile up and can be thrown around. | hook + scene |
 | [ASCII Mountains](components/ascii/ascii-mountains.tsx) | A mountain lake at sunrise: layered ridges, a sun, drifting clouds, birds and a rippling reflection. | hook + scene |
 
-### Backgrounds (24)
+### Backgrounds
 
 | Component | What it does | Needs |
 | --- | --- | --- |
@@ -137,7 +156,7 @@ import AsciiCounter from '@/components/ascii/ascii-counter';
 | [ASCII Bars](components/ascii/ascii-bars.tsx) | A spectrum analyzer that dances to a synthetic signal. No audio needed. | hook |
 | [ASCII Horizon](components/ascii/ascii-horizon.tsx) | A retro perspective grid rolling toward the viewer under a striped sun. | hook |
 
-### Objects (11)
+### Objects
 
 | Component | What it does | Needs |
 | --- | --- | --- |
@@ -153,7 +172,7 @@ import AsciiCounter from '@/components/ascii/ascii-counter';
 | [ASCII Clock](components/ascii/ascii-clock.tsx) | The current time in large pixel digits, drawn from characters. | hook |
 | [ASCII Fireworks](components/ascii/ascii-fireworks.tsx) | Rockets climb, burst into sparks and fall under gravity. Click to launch one. | hook |
 
-### Crypto (15)
+### Crypto
 
 | Component | What it does | Needs |
 | --- | --- | --- |
@@ -173,7 +192,7 @@ import AsciiCounter from '@/components/ascii/ascii-counter';
 | [ASCII Swap](components/ascii/ascii-swap.tsx) | The curve of a constant product pool. Every swap slides the pool along it and moves the price. The swaps are simulated. | hook |
 | [ASCII Diamond](components/ascii/ascii-diamond.tsx) | A faceted token that spins in place: two pyramids joined at the middle, shaded face by face. | hook + scene |
 
-### Interactive (12)
+### Interactive
 
 | Component | What it does | Needs |
 | --- | --- | --- |
@@ -233,12 +252,21 @@ export default function AsciiPulse() {
 
 The frame gives you `cols`, `rows`, `cellWidth`, `cellHeight`, `width`, `height`, `time`, `delta`, the `pointer`, and three ways to draw: `put` for a character, `fill` for a flat cell and `tile` for a shaded cell with a character on it. Pass `tiles: true` for the crisp, near square cells the scenes use.
 
+## Live data components
+
+<img src="assets/crypto.jpg" alt="Nine crypto components: Coin, Chart, Ticker, Order Book, Blocks, Network, Hash, Mempool and Depth" width="100%">
+
+The crypto and live data components (prices, order books, trades, blocks, map requests, status history) generate their own numbers, so they look alive out of the box. That data is simulated. Each component takes real data through its props.
+
 ## Good to know
 
-- **Simulated data.** The crypto and live data components (prices, order books, trades, blocks, map requests, status history) generate their own numbers so they look alive out of the box. Each one takes real data through its props.
 - **Fonts.** Canvas components use the monospace font their element inherits. Set `font-family` on a parent to change it.
 - **Server rendering.** Components render an empty canvas on the server and start drawing in the browser.
 - **Requirements.** React 18 or 19 and TypeScript. Nothing else.
+
+## Contributing
+
+Found a bug or have an idea for an effect? [Open an issue](https://github.com/Eelvanpsd/ASCII-Anything/issues). The files in `components/ascii` are generated from the project's main source, so describe the change in an issue instead of editing them in a pull request.
 
 ## Credits
 
