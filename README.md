@@ -9,11 +9,11 @@
   <br />
   <h1>ASCII Anything</h1>
   <h3>React components that draw with characters.</h3>
-  <p>87 free ASCII effects for React: living scenes, backgrounds, text, objects, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
+  <p>96 free ASCII effects for React: living scenes, backgrounds, text, objects, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
   <p>
     <a href="https://github.com/Eelvanpsd/ASCII-Anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Eelvanpsd/ASCII-Anything?style=flat&logo=github&label=Stars&color=27272a&labelColor=18181b"></a>
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-27272a?style=flat&labelColor=18181b"></a>
-    <img alt="87 components" src="https://img.shields.io/badge/Components-87-27272a?style=flat&labelColor=18181b">
+    <img alt="96 components" src="https://img.shields.io/badge/Components-96-27272a?style=flat&labelColor=18181b">
     <img alt="Dependencies: React only" src="https://img.shields.io/badge/Dependencies-React%20only-27272a?style=flat&labelColor=18181b">
   </p>
   <p>
@@ -40,7 +40,7 @@ Every component has a [live demo with controls](https://asciianything.dev/compon
 | [Scenes](#scenes) | 10 | Living scenes: an ocean, koi, a dragon, a city, mountains |
 | [Backgrounds](#backgrounds) | 24 | Rain, waves, fire, tunnels, beams and other full section fills |
 | [Objects](#objects) | 11 | Globes, maps, treemaps, calendars and other shaded objects |
-| [Crypto](#crypto) | 15 | Charts, order books, mempools, trade tapes and tokens |
+| [Crypto](#crypto) | 24 | Charts, order books, mempools, trade tapes and tokens |
 | [Interactive](#interactive) | 12 | Buttons, keyboards, file trees and pointer effects |
 
 - **Sharp on every screen**: canvases follow the size of their box and the pixel density of the display
@@ -192,7 +192,16 @@ Every component, with a link to its live demo, its source file and the helper fi
 | [ASCII Price](https://asciianything.dev/components/ascii-price) | A large price built from characters, with its change and a small chart drawn in punctuation. | [`ascii-price.tsx`](components/ascii/ascii-price.tsx) | nothing |
 | [ASCII Gauge](https://asciianything.dev/components/ascii-gauge) | A half circle gauge with colored zones and a needle, like a fear and greed index or a gas meter. | [`ascii-gauge.tsx`](components/ascii/ascii-gauge.tsx) | hook |
 | [ASCII Swap](https://asciianything.dev/components/ascii-swap) | The curve of a constant product pool. Every swap slides the pool along it and moves the price. The swaps are simulated. | [`ascii-swap.tsx`](components/ascii/ascii-swap.tsx) | hook |
-| [ASCII Diamond](https://asciianything.dev/components/ascii-diamond) | A faceted token that spins in place: two pyramids joined at the middle, shaded face by face. | [`ascii-diamond.tsx`](components/ascii/ascii-diamond.tsx) | hook + scene |
+| [ASCII Avax](https://asciianything.dev/components/ascii-avax) | The Avalanche logo as a solid block that spins in place, shaded face by face. | [`ascii-avax.tsx`](components/ascii/ascii-avax.tsx) | hook + scene |
+| [ASCII Consensus](https://asciianything.dev/components/ascii-consensus) | Avalanche style consensus: validators keep asking small random groups of peers and switch to the majority, until the whole network agrees. Simulated. | [`ascii-consensus.tsx`](components/ascii/ascii-consensus.tsx) | hook + scene |
+| [ASCII Subnets](https://asciianything.dev/components/ascii-subnets) | A network of chains around the Avalanche C-Chain, sending messages straight to each other. The traffic is simulated. | [`ascii-subnets.tsx`](components/ascii/ascii-subnets.tsx) | hook |
+| [ASCII Bridge](https://asciianything.dev/components/ascii-bridge) | Assets crossing a bridge to Avalanche: locked on the left, minted on the right. The transfers are simulated. | [`ascii-bridge.tsx`](components/ascii/ascii-bridge.tsx) | hook |
+| [ASCII Burn](https://asciianything.dev/components/ascii-burn) | Fees going up in flames: a fire along the bottom, coins dropping into it and a running count of what was burned. The numbers are simulated. | [`ascii-burn.tsx`](components/ascii/ascii-burn.tsx) | hook + scene |
+| [ASCII Validators](https://asciianything.dev/components/ascii-validators) | A staking board: validators ranked by stake, with their share, uptime and a running rewards count. The data is simulated. | [`ascii-validators.tsx`](components/ascii/ascii-validators.tsx) | hook |
+| [ASCII Gas](https://asciianything.dev/components/ascii-gas) | Gas used block by block, with the base fee rising after full blocks and falling after empty ones. The data is simulated. | [`ascii-gas.tsx`](components/ascii/ascii-gas.tsx) | hook |
+| [ASCII Liquidity](https://asciianything.dev/components/ascii-liquidity) | Liquidity spread over price bins: one token on each side of the active bin, and swaps that eat through bins and move the price. Simulated. | [`ascii-liquidity.tsx`](components/ascii/ascii-liquidity.tsx) | hook |
+| [ASCII Portfolio](https://asciianything.dev/components/ascii-portfolio) | A wallet as a ring chart: one slice per holding, with the total in the middle and the breakdown beside it. Sample data unless you pass holdings. | [`ascii-portfolio.tsx`](components/ascii/ascii-portfolio.tsx) | hook |
+| [ASCII Launch](https://asciianything.dev/components/ascii-launch) | A token launch on a bonding curve: every buy climbs the curve and raises the price, until the goal is reached and the pool goes live. Simulated. | [`ascii-launch.tsx`](components/ascii/ascii-launch.tsx) | hook |
 
 ### Interactive
 
