@@ -1,0 +1,20 @@
+{
+  "name": "ascii-anything",
+  "version": "0.1.0",
+  "description": "React components that draw with characters: scenes, backgrounds, text, objects, crypto and pointer effects.",
+  "license": "MIT",
+  "repository": "github:Eelvanpsd/ASCII-Anything",
+  "keywords": ["ascii", "react", "components", "canvas", "animation", "typescript"],
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "react": "^19",
+    "typescript": "^5"
+  }
+}
