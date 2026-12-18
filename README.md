@@ -9,11 +9,11 @@
   <br />
   <h1>ASCII Anything</h1>
   <h3>React components that draw with characters.</h3>
-  <p>96 free ASCII effects for React: living scenes, backgrounds, text, objects, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
+  <p>121 free ASCII effects for React: living scenes, 3D objects, backgrounds, text, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
   <p>
     <a href="https://github.com/Eelvanpsd/ASCII-Anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Eelvanpsd/ASCII-Anything?style=flat&logo=github&label=Stars&color=27272a&labelColor=18181b"></a>
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-27272a?style=flat&labelColor=18181b"></a>
-    <img alt="96 components" src="https://img.shields.io/badge/Components-96-27272a?style=flat&labelColor=18181b">
+    <img alt="121 components" src="https://img.shields.io/badge/Components-121-27272a?style=flat&labelColor=18181b">
     <img alt="Dependencies: React only" src="https://img.shields.io/badge/Dependencies-React%20only-27272a?style=flat&labelColor=18181b">
   </p>
   <p>
@@ -38,8 +38,9 @@ Every component has a [live demo with controls](https://asciianything.dev/compon
 | [Media](#media) | 3 | Images and SVG icons turned into live character grids |
 | [Text](#text) | 12 | Block letters, typewriters, split flaps, terminals and counters |
 | [Scenes](#scenes) | 10 | Living scenes: an ocean, koi, a dragon, a city, mountains |
+| [3D](#3d) | 30 | A rose, a gem, a laptop, 3D text, your own OBJ models and other shaded solids |
 | [Backgrounds](#backgrounds) | 24 | Rain, waves, fire, tunnels, beams and other full section fills |
-| [Objects](#objects) | 11 | Globes, maps, treemaps, calendars and other shaded objects |
+| [Objects](#objects) | 6 | Maps, treemaps, calendars, clocks and pipelines |
 | [Crypto](#crypto) | 24 | Charts, order books, mempools, trade tapes and tokens |
 | [Interactive](#interactive) | 12 | Buttons, keyboards, file trees and pointer effects |
 
@@ -61,6 +62,7 @@ Or copy single files from [`components/ascii`](components/ascii). The table belo
 | --- | --- |
 | [`use-ascii-canvas.ts`](components/ascii/use-ascii-canvas.ts) | every canvas component |
 | [`ascii-scene.ts`](components/ascii/ascii-scene.ts) | components marked `hook + scene` |
+| [`ascii-3d.ts`](components/ascii/ascii-3d.ts) | components marked `hook + 3d` |
 | [`ocean-engine/`](components/ascii/ocean-engine) | `ascii-ocean.tsx` only |
 
 **2. Use it.** Canvas components fill their parent, so give the parent a size:
@@ -129,6 +131,41 @@ Every component, with a link to its live demo, its source file and the helper fi
 | [ASCII Physics](https://asciianything.dev/components/ascii-physics) | Soft shapes with faces that fall, pile up and can be thrown around. | [`ascii-physics.tsx`](components/ascii/ascii-physics.tsx) | hook + scene |
 | [ASCII Mountains](https://asciianything.dev/components/ascii-mountains) | A mountain lake at sunrise: layered ridges, a sun, drifting clouds, birds and a rippling reflection. | [`ascii-mountains.tsx`](components/ascii/ascii-mountains.tsx) | hook + scene |
 
+### 3D
+
+| Component | What it does | Source | Needs |
+| --- | --- | --- | --- |
+| [ASCII Torus](https://asciianything.dev/components/ascii-torus) | A lit, spinning 3D torus rendered one character per cell. | [`ascii-torus.tsx`](components/ascii/ascii-torus.tsx) | hook |
+| [ASCII Globe](https://asciianything.dev/components/ascii-globe) | A lit, spinning planet. Land is dense characters, the sea is a faint dot grid. | [`ascii-globe.tsx`](components/ascii/ascii-globe.tsx) | hook |
+| [ASCII Wireframe](https://asciianything.dev/components/ascii-wireframe) | A rotating wireframe solid. Edges pick the stroke that matches their slope. | [`ascii-wireframe.tsx`](components/ascii/ascii-wireframe.tsx) | hook |
+| [ASCII Helix](https://asciianything.dev/components/ascii-helix) | A turning double helix. Near strands are dense, far strands are faint. | [`ascii-helix.tsx`](components/ascii/ascii-helix.tsx) | hook |
+| [ASCII Orb](https://asciianything.dev/components/ascii-orb) | A glowing sphere with a churning surface and a soft halo. | [`ascii-orb.tsx`](components/ascii/ascii-orb.tsx) | hook |
+| [ASCII Rose](https://asciianything.dev/components/ascii-rose) | A rose in three dimensions: a spiral of petals around a bud, on a stem with two leaves. Turns with the pointer. | [`ascii-rose.tsx`](components/ascii/ascii-rose.tsx) | hook + 3d |
+| [ASCII Heart](https://asciianything.dev/components/ascii-heart) | A solid, glossy heart that beats: two quick pulses, then a rest. | [`ascii-heart.tsx`](components/ascii/ascii-heart.tsx) | hook + 3d |
+| [ASCII Gem](https://asciianything.dev/components/ascii-gem) | A cut gemstone. Every facet is flat, so each one flashes as it turns into the light. | [`ascii-gem.tsx`](components/ascii/ascii-gem.tsx) | hook + 3d |
+| [ASCII Shell](https://asciianything.dev/components/ascii-shell) | A seashell grown from a logarithmic spiral, with ribs, growth bands and an open mouth you can look into. | [`ascii-shell.tsx`](components/ascii/ascii-shell.tsx) | hook + 3d |
+| [ASCII Knot](https://asciianything.dev/components/ascii-knot) | A torus knot: one thick rope wound around a ring, shaded and turning in space. | [`ascii-knot.tsx`](components/ascii/ascii-knot.tsx) | hook + 3d |
+| [ASCII Möbius](https://asciianything.dev/components/ascii-mobius) | A Möbius strip: a band with a half twist, with stripes that travel around its single side. | [`ascii-mobius.tsx`](components/ascii/ascii-mobius.tsx) | hook + 3d |
+| [ASCII Blob](https://asciianything.dev/components/ascii-blob) | A blob of liquid in zero gravity: drops that drift, touch and melt into one glossy body. | [`ascii-blob.tsx`](components/ascii/ascii-blob.tsx) | hook + 3d |
+| [ASCII Gyroscope](https://asciianything.dev/components/ascii-gyroscope) | Nested rings that each turn on their own axis around a bright core, like a gyroscope or an armillary sphere. | [`ascii-gyroscope.tsx`](components/ascii/ascii-gyroscope.tsx) | hook + 3d |
+| [ASCII Lotus](https://asciianything.dev/components/ascii-lotus) | A lotus on the water: rings of cupped petals around a golden heart, opening and closing as it breathes. | [`ascii-lotus.tsx`](components/ascii/ascii-lotus.tsx) | hook + 3d |
+| [ASCII Butterfly](https://asciianything.dev/components/ascii-butterfly) | A butterfly seen from above, beating two pairs of patterned wings as it drifts. | [`ascii-butterfly.tsx`](components/ascii/ascii-butterfly.tsx) | hook + 3d |
+| [ASCII Extrude](https://asciianything.dev/components/ascii-extrude) | Any word or logo as a solid block of characters with real thickness, shaded face by face as it turns. | [`ascii-extrude.tsx`](components/ascii/ascii-extrude.tsx) | hook + 3d |
+| [ASCII Model](https://asciianything.dev/components/ascii-model) | A viewer for your own 3D models: loads an OBJ file and draws it shaded in characters. | [`ascii-model.tsx`](components/ascii/ascii-model.tsx) | hook + 3d |
+| [ASCII Lathe](https://asciianything.dev/components/ascii-lathe) | An object turned on a lathe: an outline spun around its axis into a vase, a goblet, a chess pawn, a bottle or a bowl. | [`ascii-lathe.tsx`](components/ascii/ascii-lathe.tsx) | hook + 3d |
+| [ASCII Laptop](https://asciianything.dev/components/ascii-laptop) | A laptop that opens its lid and turns in space, with code scrolling up its screen. | [`ascii-laptop.tsx`](components/ascii/ascii-laptop.tsx) | hook + 3d |
+| [ASCII Lanyard](https://asciianything.dev/components/ascii-lanyard) | A badge on a strap that hangs from the top of the canvas. Grab it, throw it, and it swings and twists back to rest. | [`ascii-lanyard.tsx`](components/ascii/ascii-lanyard.tsx) | hook + 3d |
+| [ASCII Card Stack](https://asciianything.dev/components/ascii-card-stack) | A stack of cards in perspective. The front card drops away, the rest step forward and it returns at the back. | [`ascii-card-stack.tsx`](components/ascii/ascii-card-stack.tsx) | hook + 3d |
+| [ASCII Carousel](https://asciianything.dev/components/ascii-carousel) | A ring of picture cards turning in space. Cards at the front are bright, the ones behind fade back. | [`ascii-carousel.tsx`](components/ascii/ascii-carousel.tsx) | hook + 3d |
+| [ASCII Dome](https://asciianything.dev/components/ascii-dome) | A gallery wall wrapped around a dome: rows of picture tiles that drift past and bend away at the edges. | [`ascii-dome.tsx`](components/ascii/ascii-dome.tsx) | hook + 3d |
+| [ASCII Cubes](https://asciianything.dev/components/ascii-cubes) | A field of blocks seen from a corner. A slow wave runs through it and the blocks under the pointer rise. | [`ascii-cubes.tsx`](components/ascii/ascii-cubes.tsx) | hook + 3d |
+| [ASCII Ballpit](https://asciianything.dev/components/ascii-ballpit) | A pit of shaded balls that fall, pile up and bounce off each other. The pointer shoves them aside. | [`ascii-ballpit.tsx`](components/ascii/ascii-ballpit.tsx) | hook + 3d |
+| [ASCII Particle Sphere](https://asciianything.dev/components/ascii-particle-sphere) | A ball of drifting particles inside a faint glass rim. They swirl at their own pace and scatter from the pointer. | [`ascii-particle-sphere.tsx`](components/ascii/ascii-particle-sphere.tsx) | hook + 3d |
+| [ASCII Atom](https://asciianything.dev/components/ascii-atom) | The classic picture of an atom: a nucleus of packed balls with electrons racing around it on tilted orbits. | [`ascii-atom.tsx`](components/ascii/ascii-atom.tsx) | hook + 3d |
+| [ASCII Black Hole](https://asciianything.dev/components/ascii-black-hole) | A black hole: a ring of hot gas whose far side is bent up and over the dark by gravity. | [`ascii-black-hole.tsx`](components/ascii/ascii-black-hole.tsx) | hook + 3d |
+| [ASCII Terrain](https://asciianything.dev/components/ascii-terrain) | A flight over an endless landscape: hills, peaks and a sea, drawn column by column all the way to the horizon. | [`ascii-terrain.tsx`](components/ascii/ascii-terrain.tsx) | hook + 3d |
+| [ASCII Silk](https://asciianything.dev/components/ascii-silk) | A sheet of silk that fills the canvas, rolling in slow folds that catch the light. | [`ascii-silk.tsx`](components/ascii/ascii-silk.tsx) | hook + 3d |
+
 ### Backgrounds
 
 | Component | What it does | Source | Needs |
@@ -162,11 +199,6 @@ Every component, with a link to its live demo, its source file and the helper fi
 
 | Component | What it does | Source | Needs |
 | --- | --- | --- | --- |
-| [ASCII Torus](https://asciianything.dev/components/ascii-torus) | A lit, spinning 3D torus rendered one character per cell. | [`ascii-torus.tsx`](components/ascii/ascii-torus.tsx) | hook |
-| [ASCII Globe](https://asciianything.dev/components/ascii-globe) | A lit, spinning planet. Land is dense characters, the sea is a faint dot grid. | [`ascii-globe.tsx`](components/ascii/ascii-globe.tsx) | hook |
-| [ASCII Wireframe](https://asciianything.dev/components/ascii-wireframe) | A rotating wireframe solid. Edges pick the stroke that matches their slope. | [`ascii-wireframe.tsx`](components/ascii/ascii-wireframe.tsx) | hook |
-| [ASCII Helix](https://asciianything.dev/components/ascii-helix) | A turning double helix. Near strands are dense, far strands are faint. | [`ascii-helix.tsx`](components/ascii/ascii-helix.tsx) | hook |
-| [ASCII Orb](https://asciianything.dev/components/ascii-orb) | A glowing sphere with a churning surface and a soft halo. | [`ascii-orb.tsx`](components/ascii/ascii-orb.tsx) | hook |
 | [ASCII Pipeline](https://asciianything.dev/components/ascii-pipeline) | An integration diagram. Signals travel from the boxes on the left, through a hub, to the boxes on the right. | [`ascii-pipeline.tsx`](components/ascii/ascii-pipeline.tsx) | hook |
 | [ASCII World Map](https://asciianything.dev/components/ascii-world-map) | A dotted world map. Requests arc between cities and every arrival sends out a ping. The numbers are simulated. | [`ascii-world-map.tsx`](components/ascii/ascii-world-map.tsx) | hook |
 | [ASCII Treemap](https://asciianything.dev/components/ascii-treemap) | A treemap built from tiles. Every block is as large as its value, with its name and size written inside. | [`ascii-treemap.tsx`](components/ascii/ascii-treemap.tsx) | hook |
