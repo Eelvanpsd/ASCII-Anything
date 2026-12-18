@@ -9,11 +9,11 @@
   <br />
   <h1>ASCII Anything</h1>
   <h3>React components that draw with characters.</h3>
-  <p>121 free ASCII effects for React: living scenes, 3D objects, backgrounds, text, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
+  <p>131 free ASCII effects for React: living scenes, 3D objects, backgrounds, text, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
   <p>
     <a href="https://github.com/Eelvanpsd/ASCII-Anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Eelvanpsd/ASCII-Anything?style=flat&logo=github&label=Stars&color=27272a&labelColor=18181b"></a>
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-27272a?style=flat&labelColor=18181b"></a>
-    <img alt="121 components" src="https://img.shields.io/badge/Components-121-27272a?style=flat&labelColor=18181b">
+    <img alt="131 components" src="https://img.shields.io/badge/Components-131-27272a?style=flat&labelColor=18181b">
     <img alt="Dependencies: React only" src="https://img.shields.io/badge/Dependencies-React%20only-27272a?style=flat&labelColor=18181b">
   </p>
   <p>
@@ -37,7 +37,7 @@ Every component has a [live demo with controls](https://asciianything.dev/compon
 | --- | ---: | --- |
 | [Media](#media) | 3 | Images and SVG icons turned into live character grids |
 | [Text](#text) | 12 | Block letters, typewriters, split flaps, terminals and counters |
-| [Scenes](#scenes) | 10 | Living scenes: an ocean, koi, a dragon, a city, mountains |
+| [Scenes](#scenes) | 20 | Living scenes: an ocean, a breaching whale, koi, a dragon, a city, a year by a lake |
 | [3D](#3d) | 30 | A rose, a gem, a laptop, 3D text, your own OBJ models and other shaded solids |
 | [Backgrounds](#backgrounds) | 24 | Rain, waves, fire, tunnels, beams and other full section fills |
 | [Objects](#objects) | 6 | Maps, treemaps, calendars, clocks and pipelines |
@@ -130,6 +130,16 @@ Every component, with a link to its live demo, its source file and the helper fi
 | [ASCII Tree](https://asciianything.dev/components/ascii-tree) | A blossom tree grown from a seed. Branches sway, the canopy is shaded in tiles and petals drift down. | [`ascii-tree.tsx`](components/ascii/ascii-tree.tsx) | hook + scene |
 | [ASCII Physics](https://asciianything.dev/components/ascii-physics) | Soft shapes with faces that fall, pile up and can be thrown around. | [`ascii-physics.tsx`](components/ascii/ascii-physics.tsx) | hook + scene |
 | [ASCII Mountains](https://asciianything.dev/components/ascii-mountains) | A mountain lake at sunrise: layered ridges, a sun, drifting clouds, birds and a rippling reflection. | [`ascii-mountains.tsx`](components/ascii/ascii-mountains.tsx) | hook + scene |
+| [ASCII Whale](https://asciianything.dev/components/ascii-whale) | A humpback breaches: it climbs out of the sea, rolls onto its back and falls into its own spray. | [`ascii-whale.tsx`](components/ascii/ascii-whale.tsx) | hook + scene |
+| [ASCII Shark](https://asciianything.dev/components/ascii-shark) | A shark seen from above closes in on a school of fish. The school splits, flows around it and joins again. | [`ascii-shark.tsx`](components/ascii/ascii-shark.tsx) | hook + scene |
+| [ASCII Marlin](https://asciianything.dev/components/ascii-marlin) | A marlin circles a ball of sardines in deep blue water, under shafts of light from the surface. | [`ascii-marlin.tsx`](components/ascii/ascii-marlin.tsx) | hook + scene |
+| [ASCII Submarine](https://asciianything.dev/components/ascii-submarine) | A small submarine sinks through a cavern of basalt columns. Only what its two lamps touch can be seen. | [`ascii-submarine.tsx`](components/ascii/ascii-submarine.tsx) | hook + scene |
+| [ASCII Clownfish](https://asciianything.dev/components/ascii-clownfish) | A clownfish keeps house in a swaying sea anemone. The arms lean out of its way as it passes. | [`ascii-clownfish.tsx`](components/ascii/ascii-clownfish.tsx) | hook + scene |
+| [ASCII Jelly Heart](https://asciianything.dev/components/ascii-jelly-heart) | Two jellyfish swim side by side. Their bells are the shoulders of a heart and their tentacles meet at its tip. | [`ascii-jelly-heart.tsx`](components/ascii/ascii-jelly-heart.tsx) | hook + scene |
+| [ASCII Seasons](https://asciianything.dev/components/ascii-seasons) | A cabin, an apple tree and a lake under a mountain, through a whole year. The lake mirrors it all and freezes in winter. | [`ascii-seasons.tsx`](components/ascii/ascii-seasons.tsx) | hook + scene |
+| [ASCII Canopy](https://asciianything.dev/components/ascii-canopy) | Lying on the forest floor and looking straight up: crowns, shafts of light, and a bird that crosses the sun. | [`ascii-canopy.tsx`](components/ascii/ascii-canopy.tsx) | hook + scene |
+| [ASCII Heart Rain](https://asciianything.dev/components/ascii-heart-rain) | Code rain pools inside a heart until it is full. Then sparks fly out of it and settle into words. | [`ascii-heart-rain.tsx`](components/ascii/ascii-heart-rain.tsx) | hook |
+| [ASCII Corridor](https://asciianything.dev/components/ascii-corridor) | A long corridor whose walls, floor and ceiling are streams of falling code, with figures cut out of the same code. | [`ascii-corridor.tsx`](components/ascii/ascii-corridor.tsx) | hook |
 
 ### 3D
 

@@ -204,3 +204,38 @@ export function turn(from: number, to: number) {
   if (d < -Math.PI) d += Math.PI * 2;
   return d;
 }
+
+/**
+ * Visit every cell inside a leaf: a blade that starts at a point, widens and closes again at its tip.
+ * Good for fins, wings and petals. `t` runs from root to tip, `v` from -1 to 1 across the blade.
+ */
+export function leaf(
+  grid: Grid,
+  x: number,
+  y: number,
+  angle: number,
+  length: number,
+  width: number,
+  visit: (col: number, row: number, t: number, v: number) => void,
+  bend = 0,
+) {
+  const { cols, rows, cellWidth, cellHeight } = grid;
+  const reach = length + width + Math.abs(bend) * length;
+  const cos = Math.cos(angle);
+  const sin = Math.sin(angle);
+  const fromCol = Math.max(0, Math.floor((x - reach) / cellWidth));
+  const toCol = Math.min(cols - 1, Math.floor((x + reach) / cellWidth));
+  const fromRow = Math.max(0, Math.floor((y - reach) / cellHeight));
+  const toRow = Math.min(rows - 1, Math.floor((y + reach) / cellHeight));
+  for (let row = fromRow; row <= toRow; row++) {
+    for (let col = fromCol; col <= toCol; col++) {
+      const dx = (col + 0.5) * cellWidth - x;
+      const dy = (row + 0.5) * cellHeight - y;
+      const t = (dx * cos + dy * sin) / length;
+      if (t < 0 || t > 1) continue;
+      const across = -dx * sin + dy * cos - bend * length * t * t;
+      const half = width * Math.sin(Math.PI * Math.pow(t, 0.7));
+      if (Math.abs(across) < half) visit(col, row, t, across / half);
+    }
+  }
+}
