@@ -9,11 +9,11 @@
   <br />
   <h1>ASCII Anything</h1>
   <h3>React components that draw with characters.</h3>
-  <p>131 free ASCII effects for React: living scenes, 3D objects, backgrounds, text, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
+  <p>132 free ASCII effects for React: living scenes, 3D objects, backgrounds, text, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
   <p>
     <a href="https://github.com/Eelvanpsd/ASCII-Anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Eelvanpsd/ASCII-Anything?style=flat&logo=github&label=Stars&color=27272a&labelColor=18181b"></a>
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-27272a?style=flat&labelColor=18181b"></a>
-    <img alt="131 components" src="https://img.shields.io/badge/Components-131-27272a?style=flat&labelColor=18181b">
+    <img alt="132 components" src="https://img.shields.io/badge/Components-132-27272a?style=flat&labelColor=18181b">
     <img alt="Dependencies: React only" src="https://img.shields.io/badge/Dependencies-React%20only-27272a?style=flat&labelColor=18181b">
   </p>
   <p>
@@ -37,7 +37,7 @@ Every component has a [live demo with controls](https://asciianything.dev/compon
 | --- | ---: | --- |
 | [Media](#media) | 3 | Images and SVG icons turned into live character grids |
 | [Text](#text) | 12 | Block letters, typewriters, split flaps, terminals and counters |
-| [Scenes](#scenes) | 20 | Living scenes: an ocean, a breaching whale, koi, a dragon, a city, a year by a lake |
+| [Scenes](#scenes) | 21 | Living scenes: an ocean, a breaching whale, koi, a dragon, a city, a year by a lake |
 | [3D](#3d) | 30 | A rose, a gem, a laptop, 3D text, your own OBJ models and other shaded solids |
 | [Backgrounds](#backgrounds) | 24 | Rain, waves, fire, tunnels, beams and other full section fills |
 | [Objects](#objects) | 6 | Maps, treemaps, calendars, clocks and pipelines |
@@ -128,6 +128,7 @@ Every component, with a link to its live demo, its source file and the helper fi
 | [ASCII Planet](https://asciianything.dev/components/ascii-planet) | A ringed gas giant lit from one side, with banded clouds and moons that pass in front and behind. | [`ascii-planet.tsx`](components/ascii/ascii-planet.tsx) | hook + scene |
 | [ASCII City](https://asciianything.dev/components/ascii-city) | A night skyline over water. Windows switch on and off, traffic passes, and the lights reflect below. | [`ascii-city.tsx`](components/ascii/ascii-city.tsx) | hook + scene |
 | [ASCII Tree](https://asciianything.dev/components/ascii-tree) | A blossom tree grown from a seed. Branches sway, the canopy is shaded in tiles and petals drift down. | [`ascii-tree.tsx`](components/ascii/ascii-tree.tsx) | hook + scene |
+| [ASCII Christmas Tree](https://asciianything.dev/components/ascii-christmas-tree) | A tree in three dimensions that grows, gets dressed and lights up on a snowy night. Turn it with the pointer and click to play it again. | [`ascii-christmas-tree.tsx`](components/ascii/ascii-christmas-tree.tsx) | hook |
 | [ASCII Physics](https://asciianything.dev/components/ascii-physics) | Soft shapes with faces that fall, pile up and can be thrown around. | [`ascii-physics.tsx`](components/ascii/ascii-physics.tsx) | hook + scene |
 | [ASCII Mountains](https://asciianything.dev/components/ascii-mountains) | A mountain lake at sunrise: layered ridges, a sun, drifting clouds, birds and a rippling reflection. | [`ascii-mountains.tsx`](components/ascii/ascii-mountains.tsx) | hook + scene |
 | [ASCII Whale](https://asciianything.dev/components/ascii-whale) | A humpback breaches: it climbs out of the sea, rolls onto its back and falls into its own spray. | [`ascii-whale.tsx`](components/ascii/ascii-whale.tsx) | hook + scene |
