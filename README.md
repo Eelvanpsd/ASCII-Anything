@@ -9,11 +9,11 @@
   <br />
   <h1>ASCII Anything</h1>
   <h3>React components that draw with characters.</h3>
-  <p>132 free ASCII effects for React: living scenes, 3D objects, backgrounds, text, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
+  <p>139 free ASCII effects for React: living scenes, 3D objects, backgrounds, text, crypto and pointer effects.<br />One TypeScript file each. Copy it, paste it, own it.</p>
   <p>
     <a href="https://github.com/Eelvanpsd/ASCII-Anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Eelvanpsd/ASCII-Anything?style=flat&logo=github&label=Stars&color=27272a&labelColor=18181b"></a>
     <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-27272a?style=flat&labelColor=18181b"></a>
-    <img alt="132 components" src="https://img.shields.io/badge/Components-132-27272a?style=flat&labelColor=18181b">
+    <img alt="139 components" src="https://img.shields.io/badge/Components-139-27272a?style=flat&labelColor=18181b">
     <img alt="Dependencies: React only" src="https://img.shields.io/badge/Dependencies-React%20only-27272a?style=flat&labelColor=18181b">
   </p>
   <p>
@@ -37,12 +37,12 @@ Every component has a [live demo with controls](https://asciianything.dev/compon
 | --- | ---: | --- |
 | [Media](#media) | 3 | Images and SVG icons turned into live character grids |
 | [Text](#text) | 12 | Block letters, typewriters, split flaps, terminals and counters |
-| [Scenes](#scenes) | 21 | Living scenes: an ocean, a breaching whale, koi, a dragon, a city, a year by a lake |
-| [3D](#3d) | 30 | A rose, a gem, a laptop, 3D text, your own OBJ models and other shaded solids |
+| [Scenes](#scenes) | 25 | Living scenes: an ocean, a breaching whale, koi, a dragon, a city, a year by a lake |
+| [3D](#3d) | 32 | A rose, a gem, a laptop, 3D text, your own OBJ models and other shaded solids |
 | [Backgrounds](#backgrounds) | 24 | Rain, waves, fire, tunnels, beams and other full section fills |
 | [Objects](#objects) | 6 | Maps, treemaps, calendars, clocks and pipelines |
 | [Crypto](#crypto) | 24 | Charts, order books, mempools, trade tapes and tokens |
-| [Interactive](#interactive) | 12 | Buttons, keyboards, file trees and pointer effects |
+| [Interactive](#interactive) | 13 | Buttons, keyboards, file trees and pointer effects |
 
 - **Sharp on every screen**: canvases follow the size of their box and the pixel density of the display
 - **Quiet when it should be**: animation pauses while a canvas is off screen and respects `prefers-reduced-motion`
@@ -63,6 +63,7 @@ Or copy single files from [`components/ascii`](components/ascii). The table belo
 | [`use-ascii-canvas.ts`](components/ascii/use-ascii-canvas.ts) | every canvas component |
 | [`ascii-scene.ts`](components/ascii/ascii-scene.ts) | components marked `hook + scene` |
 | [`ascii-3d.ts`](components/ascii/ascii-3d.ts) | components marked `hook + 3d` |
+| [`ascii-glow.ts`](components/ascii/ascii-glow.ts) | components marked `hook + glow` |
 | [`ocean-engine/`](components/ascii/ocean-engine) | `ascii-ocean.tsx` only |
 
 **2. Use it.** Canvas components fill their parent, so give the parent a size:
@@ -129,6 +130,10 @@ Every component, with a link to its live demo, its source file and the helper fi
 | [ASCII City](https://asciianything.dev/components/ascii-city) | A night skyline over water. Windows switch on and off, traffic passes, and the lights reflect below. | [`ascii-city.tsx`](components/ascii/ascii-city.tsx) | hook + scene |
 | [ASCII Tree](https://asciianything.dev/components/ascii-tree) | A blossom tree grown from a seed. Branches sway, the canopy is shaded in tiles and petals drift down. | [`ascii-tree.tsx`](components/ascii/ascii-tree.tsx) | hook + scene |
 | [ASCII Christmas Tree](https://asciianything.dev/components/ascii-christmas-tree) | A tree in three dimensions that grows, gets dressed and lights up on a snowy night. Turn it with the pointer and click to play it again. | [`ascii-christmas-tree.tsx`](components/ascii/ascii-christmas-tree.tsx) | hook |
+| [ASCII Sleigh](https://asciianything.dev/components/ascii-sleigh) | Santa crosses the moon, his dust turns into a tree, and on the way back he drops the presents. Click to start the story again. | [`ascii-sleigh.tsx`](components/ascii/ascii-sleigh.tsx) | hook + glow |
+| [ASCII Night Drive](https://asciianything.dev/components/ascii-night-drive) | A record player at night. A small town grows out of the groove and one car drives home through it, waking the streets as it passes. | [`ascii-night-drive.tsx`](components/ascii/ascii-night-drive.tsx) | hook + glow |
+| [ASCII Blossom](https://asciianything.dev/components/ascii-blossom) | A cherry tree in the wind. Every petal that falls stays on the ground. Move the pointer to stir the air and click to shake the tree. | [`ascii-blossom.tsx`](components/ascii/ascii-blossom.tsx) | hook + glow |
+| [ASCII Northern Lights](https://asciianything.dev/components/ascii-northern-lights) | Folded curtains of light over a mountain lake that mirrors them. The curtains lean toward the pointer. | [`ascii-northern-lights.tsx`](components/ascii/ascii-northern-lights.tsx) | hook + glow |
 | [ASCII Physics](https://asciianything.dev/components/ascii-physics) | Soft shapes with faces that fall, pile up and can be thrown around. | [`ascii-physics.tsx`](components/ascii/ascii-physics.tsx) | hook + scene |
 | [ASCII Mountains](https://asciianything.dev/components/ascii-mountains) | A mountain lake at sunrise: layered ridges, a sun, drifting clouds, birds and a rippling reflection. | [`ascii-mountains.tsx`](components/ascii/ascii-mountains.tsx) | hook + scene |
 | [ASCII Whale](https://asciianything.dev/components/ascii-whale) | A humpback breaches: it climbs out of the sea, rolls onto its back and falls into its own spray. | [`ascii-whale.tsx`](components/ascii/ascii-whale.tsx) | hook + scene |
@@ -147,6 +152,8 @@ Every component, with a link to its live demo, its source file and the helper fi
 | Component | What it does | Source | Needs |
 | --- | --- | --- | --- |
 | [ASCII Torus](https://asciianything.dev/components/ascii-torus) | A lit, spinning 3D torus rendered one character per cell. | [`ascii-torus.tsx`](components/ascii/ascii-torus.tsx) | hook |
+| [ASCII Bloom](https://asciianything.dev/components/ascii-bloom) | A rose that grows from its stem, gathers its petals out of loose letters and opens. Turn it with the pointer and click to grow it again. | [`ascii-bloom.tsx`](components/ascii/ascii-bloom.tsx) | hook + glow |
+| [ASCII Watch](https://asciianything.dev/components/ascii-watch) | A watch that is put together gear by gear out of loose letters, then shows your local time. Tilt it with the pointer and click to build it again. | [`ascii-watch.tsx`](components/ascii/ascii-watch.tsx) | hook + glow |
 | [ASCII Globe](https://asciianything.dev/components/ascii-globe) | A lit, spinning planet. Land is dense characters, the sea is a faint dot grid. | [`ascii-globe.tsx`](components/ascii/ascii-globe.tsx) | hook |
 | [ASCII Wireframe](https://asciianything.dev/components/ascii-wireframe) | A rotating wireframe solid. Edges pick the stroke that matches their slope. | [`ascii-wireframe.tsx`](components/ascii/ascii-wireframe.tsx) | hook |
 | [ASCII Helix](https://asciianything.dev/components/ascii-helix) | A turning double helix. Near strands are dense, far strands are faint. | [`ascii-helix.tsx`](components/ascii/ascii-helix.tsx) | hook |
@@ -250,6 +257,7 @@ Every component, with a link to its live demo, its source file and the helper fi
 
 | Component | What it does | Source | Needs |
 | --- | --- | --- | --- |
+| [ASCII Eye](https://asciianything.dev/components/ascii-eye) | An eye that follows the pointer and narrows to a slit when it comes close. Click to change the iris, click fast to break the picture up. | [`ascii-eye.tsx`](components/ascii/ascii-eye.tsx) | hook + glow |
 | [ASCII Ripple](https://asciianything.dev/components/ascii-ripple) | A resting dot grid that sends out rings where you move and click. | [`ascii-ripple.tsx`](components/ascii/ascii-ripple.tsx) | hook |
 | [ASCII Trail](https://asciianything.dev/components/ascii-trail) | The pointer paints a fading stroke of characters across the grid. | [`ascii-trail.tsx`](components/ascii/ascii-trail.tsx) | hook |
 | [ASCII Dot Grid](https://asciianything.dev/components/ascii-dot-grid) | An even dot grid that swells near the pointer and sends a shockwave on click. | [`ascii-dot-grid.tsx`](components/ascii/ascii-dot-grid.tsx) | hook |
